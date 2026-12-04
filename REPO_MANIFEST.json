@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.record_level_evidence.manifest.v1",
+ "repo": "cain-42-rsi-evidence-hub",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "files": {
+  ".gitignore": "cf02148dd676c59a942f60460a74d07f60724ca65a263005f7ab0acc1b7cbdc8",
+  "INDEX.json": "cdca3d765407c96cd3589f863bb75b72306de6190b546b93023e4630b76410c4",
+  "README.md": "a6a13925d870674da6cd980bc4ddf15465418b15d2acbcf6f13948e47435d554",
+  "bundles/rsi-evidence-hub-2026-12-04/BLOCKED_MODEL_TESTS.json": "c9c8d205ee88e2096b43a83b4c0ff46283dae1d99cc38c93c3867f38fb65a99e",
+  "bundles/rsi-evidence-hub-2026-12-04/INDEX.json": "20d29c859e4c08894b983203a6907b32c248cd7861a44d7c46cf65a81fbd786b",
+  "bundles/rsi-evidence-hub-2026-12-04/MANIFEST.json": "379a72fc45c4fd5c295e3e66547f770ebacdf72fc519d8f1a9a70b9a543b2ab6",
+  "bundles/rsi-evidence-hub-2026-12-04/README.md": "2332e43fa405d35044cf5cce8e1e49acc233d933161c2bcb1d772b71cde3dc10",
+  "verify_all.py": "b1f30dc9b878ad6536bf22a035f13c3ef17d1d68b6c84b656aa71fa5663b175e"
+ }
+}
